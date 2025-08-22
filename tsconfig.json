@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "strict": true,
+    "declaration": true,
+    "declarationDir": "dist",
+    "outDir": "dist/types",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noImplicitAny": true,
+    "jsx": "preserve", // 保留 JSX 语法（不转换），交由后续工具处理
+    "jsxImportSource": "vue", // 指定 JSX 的运行时库为 vue（适用于 Vue 3 + JSX/TSX）
+    "isolatedModules": false,
+
+    "types": [],
+    // "esModuleInterop": true, // 允许默认导入非 ES 模块（如 CommonJS 模块）
+    "allowSyntheticDefaultImports": true
+  },
+  "include": ["packages/**/*.ts", "packages/**/*.tsx", "packages/**/*.vue"],
+  "exclude": ["node_modules", "dist"]
+}
